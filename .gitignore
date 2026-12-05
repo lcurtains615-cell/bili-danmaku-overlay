@@ -1,0 +1,19 @@
+# Chrome unpack metadata
+_metadata/
+
+# Local / private
+.env
+.env.*
+*.pem
+*.crx
+*.zip
+
+# Unused or bulky local assets (not required to load the extension)
+yangshipin.png
+demo/flower.webm
+*.webm
+
+# Junk
+.DS_Store
+Thumbs.db
+node_modules/

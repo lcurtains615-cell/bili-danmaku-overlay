@@ -1,0 +1,89 @@
+:root {
+  color-scheme: light;
+  font: 13px/1.4 "Segoe UI", "Microsoft YaHei", sans-serif;
+  background: #fff;
+  color: #1a1a1a;
+}
+
+body {
+  width: 340px;
+  margin: 0;
+  padding: 14px;
+  background: #fff;
+}
+
+h1 {
+  margin: 0;
+  font-size: 16px;
+}
+
+header p,
+.hint,
+#status,
+#delay {
+  margin: 6px 0 0;
+  color: #5c6570;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+textarea,
+input,
+select,
+button {
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: 4px;
+  border: 1px solid #d5dbe3;
+  border-radius: 6px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+  padding: 6px 8px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.span2 {
+  grid-column: 1 / -1;
+}
+
+input[type="range"] {
+  padding: 0;
+  accent-color: #2a62d6;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+button {
+  background: #2a62d6;
+  border-color: #2a62d6;
+  color: #fff;
+  cursor: pointer;
+}
+
+#stop {
+  background: #fff;
+  border-color: #d5dbe3;
+  color: #1a1a1a;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+#status:not(:empty) {
+  color: #8a5a00;
+}

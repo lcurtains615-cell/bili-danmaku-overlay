@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>B站弹幕叠层</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>B站弹幕叠层</h1>
+    <p id="page">把 B 站弹幕盖到当前网页的视频上</p>
+  </header>
+  <label for="input">稿件或直播间</label>
+  <textarea id="input" rows="3" placeholder="BV 号、稿件链接，或直播间链接 / 房间号"></textarea>
+  <label for="part">分 P</label>
+  <select id="part" disabled></select>
+  <div class="grid">
+    <label>点播偏移（秒）<input id="offset" type="number" step="0.5" value="0"></label>
+    <label>直播微调（秒）<input id="trim" type="number" step="0.1" value="0"></label>
+    <label>显示高度
+      <select id="area">
+        <option value="1">全高</option>
+        <option value="0.5">半高</option>
+        <option value="0.25">四分之一</option>
+      </select>
+    </label>
+  </div>
+  <label class="span2" for="opacity">透明度 <span id="opacity-label">100%</span>
+    <input id="opacity" type="range" min="20" max="100" step="5" value="100">
+  </label>
+  <p class="hint">点播偏移：正数让弹幕提前，负数让弹幕延后。直播微调加在 Live Audio Sync 正在使用的延迟上。</p>
+  <div class="actions">
+    <button id="start" type="button">开始</button>
+    <button id="stop" type="button">停止</button>
+  </div>
+  <p id="delay" class="delay">正在检查延迟插件…</p>
+  <p id="status" role="status"></p>
+</body>
+<script src="popup.js"></script>
+</html>

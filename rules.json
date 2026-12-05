@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        { "header": "Referer", "operation": "set", "value": "https://www.bilibili.com/" },
+        { "header": "Origin", "operation": "set", "value": "https://www.bilibili.com" }
+      ]
+    },
+    "condition": {
+      "initiatorDomains": ["glekealbhjdlndbnenhhakjeigljpdfp"],
+      "requestDomains": ["api.bilibili.com", "b23.tv"],
+      "resourceTypes": ["xmlhttprequest"]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        { "header": "Referer", "operation": "set", "value": "https://live.bilibili.com/" },
+        { "header": "Origin", "operation": "set", "value": "https://live.bilibili.com" }
+      ]
+    },
+    "condition": {
+      "initiatorDomains": ["glekealbhjdlndbnenhhakjeigljpdfp"],
+      "requestDomains": ["api.live.bilibili.com"],
+      "resourceTypes": ["xmlhttprequest"]
+    }
+  }
+]

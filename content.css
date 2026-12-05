@@ -1,0 +1,97 @@
+:host {
+  all: initial;
+}
+
+.bdo-layer {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.bdo-item {
+  position: absolute;
+  left: 0;
+  top: 0;
+  white-space: nowrap;
+  font-weight: 700;
+  line-height: 1.25;
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  text-shadow: 1px 0 0 #000, -1px 0 0 #000, 0 1px 0 #000, 0 -1px 0 #000;
+}
+
+.bdo-measure {
+  position: absolute;
+  visibility: hidden;
+  white-space: nowrap;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+.bdo-dock {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  padding: 4px 8px;
+  border-radius: 8px;
+  background: rgba(12, 16, 24, 0.88);
+  color: #fff;
+  font: 12px/1 "Segoe UI", "Microsoft YaHei", sans-serif;
+}
+
+.bdo-row,
+.bdo-opacity {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+}
+
+.bdo-dock button,
+.bdo-dock input {
+  font: inherit;
+  color: inherit;
+}
+
+.bdo-dock button {
+  border: 0;
+  border-radius: 4px;
+  background: #2c3544;
+  padding: 4px 6px;
+  cursor: pointer;
+}
+
+.bdo-dock button[aria-pressed="false"] {
+  background: #5a2a2a;
+}
+
+.bdo-opacity {
+  cursor: pointer;
+}
+
+.bdo-dock input[type="range"] {
+  flex: 1;
+  min-width: 80px;
+  height: 16px;
+  margin: 0;
+  accent-color: #2a62d6;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.bdo-value,
+.bdo-delay {
+  min-width: 42px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.bdo-delay {
+  min-width: 72px;
+  color: #c9d4e3;
+}

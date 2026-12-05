@@ -1,0 +1,48 @@
+{
+  "manifest_version": 3,
+  "name": "B站弹幕叠层",
+  "version": "1.0.0",
+  "description": "在其他网站的视频上叠加 B 站点播或直播弹幕，直播延迟可跟随 Live Audio Sync。",
+  "minimum_chrome_version": "116",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA1cmEryNREXXayePrTWNOzCKlk2tD9T6qOVbypuLCpMTTe4znbCHaNYrGqzHEn8kPl6xuP0n4r02i9SZPGuDFVwHajSPw55H/H+esNDYmPRrx+YEqvBBEagW6pQXMBSux2FL6X/mFiLNBtuyoOj4kN4d06yAP5LI6AAzEtvBELxRZJJAjOFQLupnut3aWZeR9DoueHDy7KD3AI6TjMwI4gpcCl/PP1ZrGe58+n5u/xgzBxwvjC477TLs1iRf41eoINlw/ycNZiaM6FlHsjcU7DGLM0cvghqYJuLSFfr9L3Cw6qyRY3ZkzKgcgH4oI24wZPrkmi0Dm1tFtsZsKJR78QQIDAQAB",
+  "permissions": ["storage", "scripting", "declarativeNetRequest"],
+  "host_permissions": [
+    "https://api.bilibili.com/*",
+    "https://api.live.bilibili.com/*",
+    "https://b23.tv/*",
+    "https://*.chat.bilibili.com/*",
+    "wss://*.chat.bilibili.com/*",
+    "*://*/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      { "id": "bili_headers", "enabled": true, "path": "rules.json" }
+    ]
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "B站弹幕叠层",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["content.css"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
